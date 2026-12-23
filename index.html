@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" /><meta name="robots" content="noindex,nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>기프트모리 · 모바일 상품권 체험용 데모</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="preload"
+      href="PretendardVariable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="shop.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="logo" href="./"
+          ><img src="mark.svg" width="36" alt="" />기프트모리</a
+        >
+        <form id="search" role="search">
+          <input
+            aria-label="상품권 검색"
+            type="search"
+            placeholder="어떤 상품권을 찾으세요?"
+            maxlength="50"
+          /><button type="submit" aria-label="검색" data-icon="search"></button>
+        </form>
+        <div class="actions">
+          <div id="user"></div>
+          <button
+            data-do="likes"
+            aria-label="찜한 상품"
+            data-icon="heart"
+          ></button
+          ><button data-do="cart" aria-label="장바구니" id="bag"></button>
+        </div>
+      </div>
+      <div class="wrap bar">
+        <nav aria-label="스토어">
+          <button data-do="browse">전체 상품</button
+          ><button data-do="bundles">추천 세트</button
+          ><button data-do="bulk">기업·대량구매</button
+          ><button data-do="benefits">쿠폰·포인트</button>
+        </nav>
+        <div id="sandbox"></div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div id="offer"></div>
+        <img
+          src="hero.png"
+          class="heroArt"
+          alt="빨간 리본으로 포장한 선물 카드"
+          fetchpriority="high"
+        />
+      </section>
+      <section id="catalog">
+        <div class="title">
+          <h2 id="heading">인기 상품권</h2>
+          <div class="sort">
+            <select aria-label="상품 정렬">
+              <option>인기순</option>
+              <option>할인율 높은순</option>
+              <option>낮은 가격순</option>
+              <option>높은 가격순</option></select
+            ><i data-icon="down"></i>
+          </div>
+        </div>
+        <nav id="tabs" aria-label="카테고리"></nav>
+        <div id="products"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>기프트모리</strong>　체험용 쇼핑몰
+        <p>
+          브랜드와 가격은 예시이며 실제 결제, 상품권 발송, 가상계좌 발급은
+          이루어지지 않습니다.
+        </p>
+        <button data-do="guide">이용 안내</button>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialogTitle">
+      <div class="dialogHead">
+        <h2 id="dialogTitle"></h2>
+        <button data-icon="x" aria-label="닫기" data-do="close"></button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
