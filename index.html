@@ -13,10 +13,19 @@
       crossorigin
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="suite.css" />
     <script type="module" src="shop.js"></script>
   </head>
   <body>
     <header>
+      <div class="service">
+        <div class="wrap">
+          <span>기프트모리 체험 스토어 · 실제 결제 없음</span
+          ><button id="memberShortcut" data-go="orders">주문 조회</button
+          ><button data-go="quotes">견적함</button
+          ><button data-go="help">고객센터</button>
+        </div>
+      </div>
       <div class="wrap top">
         <a class="logo" href="./"
           ><img src="mark.svg" width="36" alt="" />기프트모리</a
@@ -42,6 +51,7 @@
       <div class="wrap bar">
         <nav aria-label="스토어">
           <button data-do="browse">전체 상품</button
+          ><button data-go="write">선물 카드</button
           ><button data-do="bundles">추천 세트</button
           ><button data-do="bulk">기업·대량구매</button
           ><button data-do="benefits">쿠폰·포인트</button>
@@ -49,16 +59,31 @@
         <div id="sandbox"></div>
       </div>
     </header>
-    <main class="wrap">
-      <section class="hero">
-        <div id="offer"></div>
-        <img
-          src="hero.png"
-          class="heroArt"
-          alt="빨간 리본으로 포장한 선물 카드"
-          fetchpriority="high"
-        />
-      </section>
+    <main class="wrap" id="shop">
+      <div id="pro">
+        <section class="hero">
+          <div id="offer"></div>
+          <img
+            src="hero.png"
+            class="heroArt"
+            alt="빨간 리본으로 포장한 선물 카드"
+            fetchpriority="high"
+          />
+        </section>
+        <div class="feats">
+          <button data-go="write" class="birthday">
+            <span
+              ><small>선물 카드</small>생일엔 나만의<br />한 줄을 더해요</span
+            ><img src="cake.webp" alt="" />
+          </button>
+          <button data-do="bulk" class="corp">
+            <span
+              ><small>기업 복지 · 답례품</small>대량 구매 견적을<br />한
+              번에</span
+            ><img src="boxes.webp" alt="" />
+          </button>
+        </div>
+      </div>
       <section id="catalog">
         <div class="title">
           <h2 id="heading">인기 상품권</h2>
@@ -74,7 +99,27 @@
         <nav id="tabs" aria-label="카테고리"></nav>
         <div id="products"></div>
       </section>
+      <section id="recent"></section>
+      <section class="story">
+        <div>
+          <small>GIFT FOR YOU</small>
+          <h2>선물에 마음을 더하는 법</h2>
+          <p>좋아할 만한 상품을 골라 직접 쓴 카드와 함께 담아보세요.</p>
+          <button class="heroBtn" data-go="write">선물 카드 만들기</button>
+        </div>
+        <video
+          class="spot"
+          aria-label="선물 상자와 기프트카드 소개 영상"
+          muted
+          loop
+          playsinline
+          controls
+          poster="poster.webp" preload="none"
+          src="giftmori.mp4"
+        ></video>
+      </section>
     </main>
+    <main class="wrap" id="seller" hidden></main>
     <footer>
       <div class="wrap">
         <strong>기프트모리</strong>　체험용 쇼핑몰
