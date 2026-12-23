@@ -13,8 +13,8 @@
       crossorigin
     />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="suite.css" />
-    <script type="module" src="shop.js"></script>
+    <link rel="stylesheet" href="suite.css?v=3" />
+    <script type="module" src="shop.js?v=3"></script>
   </head>
   <body>
     <header>
@@ -52,6 +52,7 @@
         <nav aria-label="스토어">
           <button data-do="browse">전체 상품</button
           ><button data-go="write">선물 카드</button
+          ><button data-go="finder">맞춤 추천</button
           ><button data-do="bundles">추천 세트</button
           ><button data-do="bulk">기업·대량구매</button
           ><button data-do="benefits">쿠폰·포인트</button>
@@ -114,8 +115,9 @@
           loop
           playsinline
           controls
-          poster="poster.webp" preload="none"
-          src="giftmori.mp4"
+          poster="poster.webp?v=2"
+          preload="none"
+          src="giftmori.mp4?v=2"
         ></video>
       </section>
     </main>
